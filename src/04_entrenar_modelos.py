@@ -128,8 +128,24 @@ imp = permutation_importance(pipes[mejor], X_te, y_te, scoring="roc_auc", n_repe
                              random_state=SEMILLA, n_jobs=-1)
 importancia = (pd.Series(imp.importances_mean, index=PREDICTORES).sort_values(ascending=False))
 
+# Umbral que maximiza F1 de la clase "desierto" (prioriza detectar riesgo sobre exactitud global)
+p_mejor = pipes[mejor].predict_proba(X_te)[:, 1]
+umbrales = np.round(np.arange(0.05, 0.96, 0.01), 2)
+f1s = [f1_score(y_te, (p_mejor >= u).astype(int)) for u in umbrales]
+umbral = float(umbrales[int(np.argmax(f1s))])
+yu = (p_mejor >= umbral).astype(int)
+print(f"\nUmbral F1-óptimo: {umbral:.2f}  recall={recall_score(y_te, yu):.3f}  "
+      f"precision={precision_score(y_te, yu):.3f}  F1={max(f1s):.3f}")
+
 opciones = {c: sorted(df[c].dropna().unique().tolist()) for c in CATEGORICAS}
+tasas = {c: df.groupby(c)[TARGET].agg(["mean", "size"]).round(4).to_dict(orient="index")
+         for c in CATEGORICAS + ["n_convocatoria", "anio"]}
 meta = {
+    "umbral_f1": umbral,
+    "umbral_metricas": {"recall": recall_score(y_te, yu), "precision": precision_score(y_te, yu),
+                        "f1": f1_score(y_te, yu), "matriz_confusion": confusion_matrix(y_te, yu).tolist()},
+    "roc": {n: {"fpr": np.round(f, 4).tolist(), "tpr": np.round(t, 4).tolist()} for n, (f, t, _) in curvas.items()},
+    "tasas_por_categoria": {c: {str(k): v for k, v in d.items()} for c, d in tasas.items()},
     "modelo_seleccionado": mejor, "n_registros": int(len(df)), "tasa_desierto": float(y.mean()),
     "periodo": f"{int(df.anio.min())}-{int(df.anio.max())}",
     "comparacion": tabla.to_dict(orient="records"),

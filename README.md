@@ -22,11 +22,21 @@ data/raw/*.csv ──► ETL (Python) ──► Data Warehouse embebido ──�
 | 2 | `src/02_etl_dw.py` | `data/dw/dw_gore.sqlite` – 6 dimensiones + `FactItemConvocado`, bitácora y validación de cuadre |
 | 3 | `src/03_dataset_ml.py` | `data/processed/dataset_items.csv` + diccionario de datos |
 | 4 | `src/04_entrenar_modelos.py` | `models/modelo_final.joblib`, `models/metricas.json`, `reports/figuras/` |
+| 5 | `app/app.py` | App web Streamlit: predicción, recomendaciones, simulador de cartera, métricas y DW |
 
 ```bash
 pip install -r requirements.txt
 python ejecutar_todo.py          # regenera DW, dataset y modelos (~20 s)
 ```
+
+## App web
+```bash
+streamlit run app/app.py        # http://localhost:8501
+```
+Cuatro pestañas: **Evaluar un ítem** (probabilidad de desierto + acciones recomendadas),
+**Simulador de cartera** (desiertos evitados por política), **Desempeño del modelo** (6 algoritmos, ROC,
+importancia, matrices de confusión) y **Datos** (consultas SQL al DW embebido y descarga del dataset).
+Capturas en [`reports/capturas_app/`](reports/capturas_app/).
 
 El DW es un único archivo SQLite: se abre con Python (`sqlite3`), DB Browser for SQLite, DBeaver o Power BI
 (conector ODBC SQLite), sin instalar ningún servidor.
