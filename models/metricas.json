@@ -1,0 +1,276 @@
+{
+  "modelo_seleccionado": "Gradient Boosting",
+  "n_registros": 4040,
+  "tasa_desierto": 0.2908415841584158,
+  "periodo": "2018-2025",
+  "comparacion": [
+    {
+      "modelo": "Gradient Boosting",
+      "accuracy": 0.7648514851485149,
+      "precision": 0.6470588235294118,
+      "recall": 0.42127659574468085,
+      "f1": 0.5103092783505154,
+      "auc": 0.7888975530058298,
+      "auc_cv_media": 0.8123432609336796,
+      "auc_cv_std": 0.0154181181515019,
+      "auc_temporal_2024_25": 0.7144112035456959,
+      "seg_entrenamiento": 2.2094814777374268,
+      "ms_prediccion": 2.999544143676758,
+      "matriz_confusion": [
+        [
+          519,
+          54
+        ],
+        [
+          136,
+          99
+        ]
+      ]
+    },
+    {
+      "modelo": "Random Forest",
+      "accuracy": 0.7091584158415841,
+      "precision": 0.5,
+      "recall": 0.6042553191489362,
+      "f1": 0.5472061657032755,
+      "auc": 0.7790464520441128,
+      "auc_cv_media": 0.8025820652210216,
+      "auc_cv_std": 0.01706395567213222,
+      "auc_temporal_2024_25": 0.7045011495070155,
+      "seg_entrenamiento": 2.8502705097198486,
+      "ms_prediccion": 39.99066352844238,
+      "matriz_confusion": [
+        [
+          431,
+          142
+        ],
+        [
+          93,
+          142
+        ]
+      ]
+    },
+    {
+      "modelo": "SVM (RBF)",
+      "accuracy": 0.719059405940594,
+      "precision": 0.5204081632653061,
+      "recall": 0.4340425531914894,
+      "f1": 0.4733178654292343,
+      "auc": 0.7492295124577624,
+      "auc_cv_media": 0.7656500083903197,
+      "auc_cv_std": 0.01583800582367228,
+      "auc_temporal_2024_25": 0.6341131020098596,
+      "seg_entrenamiento": 3.3575758934020996,
+      "ms_prediccion": 3.997802734375,
+      "matriz_confusion": [
+        [
+          479,
+          94
+        ],
+        [
+          133,
+          102
+        ]
+      ]
+    },
+    {
+      "modelo": "Regresión Logística",
+      "accuracy": 0.6485148514851485,
+      "precision": 0.43137254901960786,
+      "recall": 0.6553191489361702,
+      "f1": 0.5202702702702703,
+      "auc": 0.7205822286584235,
+      "auc_cv_media": 0.7495055961104542,
+      "auc_cv_std": 0.019052778191097512,
+      "auc_temporal_2024_25": 0.6472642918088738,
+      "seg_entrenamiento": 1.5613994598388672,
+      "ms_prediccion": 3.0176639556884766,
+      "matriz_confusion": [
+        [
+          370,
+          203
+        ],
+        [
+          81,
+          154
+        ]
+      ]
+    },
+    {
+      "modelo": "KNN",
+      "accuracy": 0.7376237623762376,
+      "precision": 0.5793103448275863,
+      "recall": 0.3574468085106383,
+      "f1": 0.4421052631578947,
+      "auc": 0.7029445620288886,
+      "auc_cv_media": 0.7254548079568165,
+      "auc_cv_std": 0.02634332257283784,
+      "auc_temporal_2024_25": 0.6428025455062572,
+      "seg_entrenamiento": 1.1501381397247314,
+      "ms_prediccion": 15.750885009765625,
+      "matriz_confusion": [
+        [
+          512,
+          61
+        ],
+        [
+          151,
+          84
+        ]
+      ]
+    },
+    {
+      "modelo": "Naive Bayes",
+      "accuracy": 0.5433168316831684,
+      "precision": 0.37065637065637064,
+      "recall": 0.8170212765957446,
+      "f1": 0.5099601593625498,
+      "auc": 0.6975047343210427,
+      "auc_cv_media": 0.7166306029674404,
+      "auc_cv_std": 0.017890638487047087,
+      "auc_temporal_2024_25": 0.6339679323094426,
+      "seg_entrenamiento": 1.114847183227539,
+      "ms_prediccion": 2.51007080078125,
+      "matriz_confusion": [
+        [
+          247,
+          326
+        ],
+        [
+          43,
+          192
+        ]
+      ]
+    }
+  ],
+  "importancia_permutacion": {
+    "modalidad": 0.0815,
+    "log_valor_proceso": 0.0626,
+    "n_items_proceso": 0.052,
+    "entidad": 0.0223,
+    "log_cantidad": 0.0124,
+    "peso_item": 0.0108,
+    "anio": 0.0051,
+    "n_convocatoria": 0.0047,
+    "log_valor_item": 0.0038,
+    "dias_consultas": 0.0032,
+    "emergencia_covid": 0.0029,
+    "segmento": 0.0025,
+    "sin_dato_consultas": 0.0023,
+    "con_proyecto_inversion": 0.0018,
+    "unidad_medida": 0.0012,
+    "mes": 0.0008,
+    "posicion_item": 0.0006,
+    "marco_especial": 0.0005,
+    "objeto": 0.0004,
+    "es_reconvocatoria": 0.0002,
+    "cierre_anio": 0.0001
+  },
+  "opciones_categoricas": {
+    "entidad": [
+      "Agricultura",
+      "Autoridad Portuaria",
+      "Colegio Militar",
+      "Gerencia de Educación",
+      "Gerencia de Salud",
+      "Hospital Belén",
+      "Hospital Las Mercedes",
+      "Hospital Regional Lambayeque",
+      "PE Olmos-Tinajones",
+      "Sede Central",
+      "Transportes",
+      "UGEL Ferreñafe",
+      "UGEL Lambayeque"
+    ],
+    "modalidad": [
+      "Adjudicación Simplificada",
+      "Comparación de Precios",
+      "Concurso Público",
+      "Concurso Público Abreviado",
+      "Contratación Directa",
+      "Licitación Pública",
+      "Licitación Pública Abreviada",
+      "Otros",
+      "Procedimiento Especial",
+      "Subasta Inversa"
+    ],
+    "objeto": [
+      "Bienes",
+      "Obras",
+      "Servicios"
+    ],
+    "segmento": [
+      "Alimentos, bebidas y tabaco",
+      "Artículos domésticos, suministros y productos electrónicos de consumo",
+      "Combustibles, aditivos para combustibles, lubricantes y anticorrosivos",
+      "Componentes y equipos para distribución y sistemas de acondicionamiento",
+      "Componentes y suministros electrónicos",
+      "Componentes y suministros para estructuras, edificación, construcción y obras civiles",
+      "Componentes, accesorios y suministros de sistemas eléctricos e iluminación",
+      "Difusión de tecnologías de información y telecomunicaciones",
+      "Equipo médico, accesorios y suministros",
+      "Equipos de limpieza y suministros",
+      "Equipos de oficina, accesorios y suministros",
+      "Equipos y suministros de defensa, orden público, protección, vigilancia y seguridad",
+      "Equipos y suministros de laboratorio, de medición, de observación y de pruebas",
+      "Equipos y suministros para impresión, fotografía y audiovisuales",
+      "Equipos, suministros y accesorios para deportes y recreación",
+      "Herramientas y maquinaria general",
+      "Instrumentos musicales, juegos, artes, artesanías y equipo educativo",
+      "Maquinaria y accesorios de minería y perforación de pozos",
+      "Maquinaria y accesorios para agricultura, pesca, silvicultura y fauna",
+      "Maquinaria y accesorios para construcción y edificación",
+      "Maquinaria y accesorios para generación y distribución de energía",
+      "Maquinaria y accesorios para manufactura y procesamiento industrial",
+      "Maquinaria, accesorios y suministros para manejo, acondicionamiento y almacenamiento de materiales",
+      "Maquinaria, equipo y suministros para la industria de servicios",
+      "Material mineral, textil y vegetal y animal no comestible",
+      "Material químico incluyendo bioquímicos y materiales de gas",
+      "Material vivo vegetal y animal, accesorios y suministros",
+      "Materiales y productos de papel",
+      "Medicamentos y productos farmacéuticos",
+      "Muebles, mobiliario y decoración",
+      "Publicaciones impresas, publicaciones electrónicas y accesorios",
+      "Ropa, maletas y productos de aseo personal",
+      "Servicios basados en ingeniería, investigación y tecnología",
+      "Servicios de contratación agrícola, pesquera, forestal y de fauna",
+      "Servicios de defensa nacional, orden público, seguridad y vigilancia",
+      "Servicios de edificación, construcción de instalaciones y mantenimiento",
+      "Servicios de gestión, servicios profesionales de empresa y servicios administrativos",
+      "Servicios de limpieza, descontaminación y tratamiento de residuos",
+      "Servicios de minería, petróleo y gas",
+      "Servicios de producción industrial y manufactura",
+      "Servicios de salud",
+      "Servicios de transporte, almacenaje y correo",
+      "Servicios de viajes, alimentación, alojamiento y entretenimiento",
+      "Servicios editoriales, de diseño, de artes gráficas y bellas artes",
+      "Servicios educativos y de formación",
+      "Servicios financieros y de seguros",
+      "Servicios medioambientales",
+      "Servicios personales y domésticos",
+      "Servicios políticos y de asuntos cívicos",
+      "Servicios públicos y servicios relacionados con el sector público",
+      "Sin clasificar",
+      "Terrenos, edificios, estructuras y vías",
+      "Vehículos comerciales, militares y particulares, accesorios y componentes"
+    ],
+    "unidad_medida": [
+      "Galon",
+      "Otra",
+      "Servicio",
+      "Unidad"
+    ]
+  },
+  "medianas": {
+    "log_valor_item": 5.252810327300116,
+    "log_valor_proceso": 5.410916404565556,
+    "log_cantidad": 0.0,
+    "peso_item": 1.0,
+    "n_items_proceso": 1.0,
+    "posicion_item": 1.0,
+    "n_convocatoria": 1.0,
+    "anio": 2022.0,
+    "mes": 8.0,
+    "dias_consultas": 3.0
+  }
+}

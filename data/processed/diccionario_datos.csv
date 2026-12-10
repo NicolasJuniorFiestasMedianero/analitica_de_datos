@@ -1,0 +1,37 @@
+variable,descripcion,origen_dw,tipo,rol,ejemplo,dominio,completitud_%
+id_item,Id. del ítem en SEACE,FactItemConvocado,Texto / Id.,Identificador,1113910,4040 categorías,100.0
+ocid,Id. OCDS del proceso,DimProceso,Texto / Id.,Identificador,ocds-dgv273-seacev3-424864,3230 categorías,100.0
+codigo_proceso,Nomenclatura del proceso,DimProceso,Texto / Id.,Identificador,AS-SM-1-2018-HRL-1,3056 categorías,100.0
+fecha_convocatoria,Fecha de publicación de la convocatoria,DimFecha,Texto / Id.,Identificador,2018-01-19,1232 categorías,100.0
+descripcion_item,Descripción del ítem,FactItemConvocado,Texto / Id.,Identificador,ADQUISICION DE TARJETAS  ELECTRONICAS DE,3085 categorías,100.0
+entidad,Unidad ejecutora del GORE,DimEntidad,Categórica nominal,Predictor,Hospital Regional Lambayeque,13 categorías,100.0
+tipo_unidad,Agrupación de la unidad ejecutora,DimEntidad,Categórica nominal,Agrupación (EDA),Hospital,6 categorías,100.0
+modalidad,Familia del procedimiento de selección,DimProcedimiento,Categórica nominal,Predictor,Adjudicación Simplificada,10 categorías,100.0
+marco_especial,"1 = DU, ley especial, homologación o régimen especial",DimProcedimiento,Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+objeto,Bienes / Servicios / Obras,DimObjeto,Categórica nominal,Predictor,Bienes,3 categorías,100.0
+segmento,Segmento CUBSO (UNSPSC) del ítem,DimSegmento,Categórica nominal,Predictor,"Alimentos, bebidas y tabaco",53 categorías,100.0
+cod_segmento,Código CUBSO de 2 dígitos,DimSegmento,Categórica nominal,Código (el modelo usa 'segmento'),50,53 categorías,100.0
+unidad_medida,Unidad de medida agrupada,FactItemConvocado,Categórica nominal,Predictor,Unidad,4 categorías,100.0
+n_convocatoria,N.° de convocatoria del proceso (1 = primera; tope 5),DimProceso,Numérica discreta,Predictor,1,1.00 – 5.00,100.0
+es_reconvocatoria,1 = el proceso ya fue convocado antes,Derivada (paso 3),Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+valor_item,Valor referencial del ítem (S/),FactItemConvocado,Numérica continua,Variable base (el modelo usa su log10),"1,200,000.00","12,880.00 – 171,135,983.55",99.2
+valor_proceso,Valor referencial del proceso (S/),DimProceso,Numérica continua,Variable base (el modelo usa su log10),"1,200,000.00","34,099.50 – 171,135,983.55",94.0
+cantidad,Cantidad solicitada,FactItemConvocado,Numérica continua,Variable base (el modelo usa su log10),"1,217.00","1.00 – 4,750,362.81",100.0
+log_valor_item,log10 del valor del ítem,Derivada (paso 3),Numérica continua,Predictor,6.08,4.11 – 8.23,99.2
+log_valor_proceso,log10 del valor del proceso,Derivada (paso 3),Numérica continua,Predictor,6.08,4.53 – 8.23,94.0
+log_cantidad,log10 de la cantidad,Derivada (paso 3),Numérica continua,Predictor,3.09,0.00 – 6.68,100.0
+peso_item,Valor del ítem / valor del proceso,Derivada (paso 3),Numérica continua,Predictor,1.00,0.00 – 1.00,94.0
+n_items_proceso,N.° de ítems del proceso,DimProceso,Numérica discreta,Predictor,1,1.00 – 29.00,100.0
+posicion_item,Posición del ítem en el proceso,FactItemConvocado,Numérica discreta,Predictor,1,"1.00 – 32,000.00",100.0
+anio,Año de convocatoria,DimFecha,Numérica discreta,Predictor,2018,"2,018.00 – 2,025.00",100.0
+mes,Mes de convocatoria,DimFecha,Numérica discreta,Predictor,1,1.00 – 12.00,100.0
+trimestre,Trimestre,DimFecha,Numérica discreta,Derivada de mes (EDA),1,1.00 – 4.00,100.0
+dia_semana,0 = lunes … 6 = domingo,DimFecha,Numérica discreta,EDA,4,0.00 – 6.00,100.0
+cierre_anio,1 = convocado en nov.-dic.,DimFecha,Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+emergencia_covid,1 = convocado en 2020-2021,DimFecha,Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+dias_consultas,Duración del periodo de consultas (días),DimProceso,Numérica continua,Predictor,1.00,1.00 – 167.00,74.0
+sin_dato_consultas,1 = sin periodo de consultas registrado,Derivada (paso 3),Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+con_proyecto_inversion,1 = financiado con proyecto de inversión,DimProceso,Binaria (0/1),Predictor,0,0.00 – 1.00,100.0
+n_postores,N.° de participantes registrados,DimProceso,Numérica discreta,Solo EDA (se conoce después de convocar),3,0.00 – 201.00,100.0
+estado_final,Estado del ítem en SEACE,FactItemConvocado,Categórica nominal,Solo EDA (se conoce después de convocar),CONTRATADO,6 categorías,100.0
+desierto,"1 = desierto/nulo/cancelado, 0 = con buena pro",FactItemConvocado,Binaria (0/1),Target,0,0.00 – 1.00,100.0

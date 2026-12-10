@@ -1,0 +1,21 @@
+Fuente: 3373 procesos, 4276 ítems
+Distribución statusDetails: {'CONTRATADO': 2708, 'DESIERTO': 782, 'NULO': 296, 'CONVOCADO': 122, 'CANCELADO': 103, 'CONSENTIDO': 92, 'ADJUDICADO': 85, 'RETROTRAIDO_POR_RESOLUCION': 71, 'NO_SUSCRIPCION_CONTRATO POR_DECISION_ENTIDAD': 9, 'PENDIENTE_DE_REGISTRO_DE_EFECTO': 4, 'SUSPENDIDO': 3, 'CONVOCADO_POR_REINICIO': 1}
+[Limpieza] Se excluyen 210 ítems sin resultado final (['CONVOCADO', 'CONVOCADO_POR_REINICIO', 'NO_SUSCRIPCION_CONTRATO POR_DECISION_ENTIDAD', 'PENDIENTE_DE_REGISTRO_DE_EFECTO', 'RETROTRAIDO_POR_RESOLUCION', 'SUSPENDIDO'])
+[Limpieza] N.° de convocatoria no legible en 0 ítems -> se imputa 1
+[Limpieza] 548 ítems sin código CUBSO -> 'Sin clasificar'
+[Limpieza] valor_item: 31 valores <= 0 -> NaN (se imputan con la mediana en el pipeline)
+[Limpieza] valor_proceso: 244 valores <= 0 -> NaN (se imputan con la mediana en el pipeline)
+[Limpieza] Ítems republicados en varios OCID: se eliminan 26 versiones antiguas
+[Carga] DimEntidad             14 filas
+[Carga] DimProcedimiento       23 filas
+[Carga] DimObjeto               4 filas
+[Carga] DimSegmento            54 filas
+[Carga] DimFecha             2922 filas
+[Carga] DimProceso           3230 filas
+[Carga] FactItemConvocado    4040 filas
+[Validación] Ítems con resultado final          fuente=           4,040 DW=           4,040 cuadra=Sí
+[Validación] Ítems desiertos/nulos/cancelados   fuente=           1,175 DW=           1,175 cuadra=Sí
+[Validación] Valor referencial ítems (S/)       fuente= 5,076,169,100.4 DW= 5,076,169,100.4 cuadra=Sí
+[Validación] Procesos                           fuente=           3,230 DW=           3,230 cuadra=Sí
+[Validación] Hechos con clave Desconocido (0)   fuente=               0 DW=               0 cuadra=Sí
+DW generado: dw_gore.sqlite (1.5 MB) en 0.2 s | desierto=1: 1175 (29.1%)

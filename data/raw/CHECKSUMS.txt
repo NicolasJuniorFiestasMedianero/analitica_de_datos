@@ -1,0 +1,3 @@
+581f33df50c304a9bdb1a2bad5f40d42caf70eaa60436bb0aa693aee23b797a4  items.csv
+cd10a1e1b257e9df4664f81cffa1728fd5e2c4bd19dcf7fe3106d672a0e71a0a  postores_proceso.csv
+56ed36ae87e02119856b46311eb2cad4e70c2685892ff3e9ba836de92bf02c13  procesos.csv

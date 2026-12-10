@@ -1,0 +1,57 @@
+cod_segmento,segmento
+10,"Material vivo vegetal y animal, accesorios y suministros"
+11,"Material mineral, textil y vegetal y animal no comestible"
+12,Material químico incluyendo bioquímicos y materiales de gas
+13,"Resinas, colofonias, cauchos, espumas, películas y elastómeros"
+14,Materiales y productos de papel
+15,"Combustibles, aditivos para combustibles, lubricantes y anticorrosivos"
+20,Maquinaria y accesorios de minería y perforación de pozos
+21,"Maquinaria y accesorios para agricultura, pesca, silvicultura y fauna"
+22,Maquinaria y accesorios para construcción y edificación
+23,Maquinaria y accesorios para manufactura y procesamiento industrial
+24,"Maquinaria, accesorios y suministros para manejo, acondicionamiento y almacenamiento de materiales"
+25,"Vehículos comerciales, militares y particulares, accesorios y componentes"
+26,Maquinaria y accesorios para generación y distribución de energía
+27,Herramientas y maquinaria general
+30,"Componentes y suministros para estructuras, edificación, construcción y obras civiles"
+31,Componentes y suministros de manufactura
+32,Componentes y suministros electrónicos
+39,"Componentes, accesorios y suministros de sistemas eléctricos e iluminación"
+40,Componentes y equipos para distribución y sistemas de acondicionamiento
+41,"Equipos y suministros de laboratorio, de medición, de observación y de pruebas"
+42,"Equipo médico, accesorios y suministros"
+43,Difusión de tecnologías de información y telecomunicaciones
+44,"Equipos de oficina, accesorios y suministros"
+45,"Equipos y suministros para impresión, fotografía y audiovisuales"
+46,"Equipos y suministros de defensa, orden público, protección, vigilancia y seguridad"
+47,Equipos de limpieza y suministros
+48,"Maquinaria, equipo y suministros para la industria de servicios"
+49,"Equipos, suministros y accesorios para deportes y recreación"
+50,"Alimentos, bebidas y tabaco"
+51,Medicamentos y productos farmacéuticos
+52,"Artículos domésticos, suministros y productos electrónicos de consumo"
+53,"Ropa, maletas y productos de aseo personal"
+54,"Productos para relojería, joyería y piedras preciosas"
+55,"Publicaciones impresas, publicaciones electrónicas y accesorios"
+56,"Muebles, mobiliario y decoración"
+60,"Instrumentos musicales, juegos, artes, artesanías y equipo educativo"
+70,"Servicios de contratación agrícola, pesquera, forestal y de fauna"
+71,"Servicios de minería, petróleo y gas"
+72,"Servicios de edificación, construcción de instalaciones y mantenimiento"
+73,Servicios de producción industrial y manufactura
+76,"Servicios de limpieza, descontaminación y tratamiento de residuos"
+77,Servicios medioambientales
+78,"Servicios de transporte, almacenaje y correo"
+80,"Servicios de gestión, servicios profesionales de empresa y servicios administrativos"
+81,"Servicios basados en ingeniería, investigación y tecnología"
+82,"Servicios editoriales, de diseño, de artes gráficas y bellas artes"
+83,Servicios públicos y servicios relacionados con el sector público
+84,Servicios financieros y de seguros
+85,Servicios de salud
+86,Servicios educativos y de formación
+90,"Servicios de viajes, alimentación, alojamiento y entretenimiento"
+91,Servicios personales y domésticos
+92,"Servicios de defensa nacional, orden público, seguridad y vigilancia"
+93,Servicios políticos y de asuntos cívicos
+94,Organizaciones y clubes
+95,"Terrenos, edificios, estructuras y vías"
