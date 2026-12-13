@@ -30,6 +30,8 @@ python ejecutar_todo.py          # regenera DW, dataset y modelos (~20 s)
 ```
 
 ## App web
+**En línea:** https://nwfsgavgzksbp4nur88jtb.streamlit.app (Streamlit Community Cloud, Python 3.12)
+
 ```bash
 streamlit run app/app.py        # http://localhost:8501
 ```
